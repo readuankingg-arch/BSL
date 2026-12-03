@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh Life Simulator",
+  "description": "Mobile-first 3D open-world life simulation game set in Mirpur 10, Dhaka, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
